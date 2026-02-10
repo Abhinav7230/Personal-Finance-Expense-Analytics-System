@@ -1,0 +1,75 @@
+############################
+# Dependencies
+############################
+node_modules/
+
+############################
+# Logs
+############################
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+############################
+# Build outputs
+############################
+dist/
+dist-ssr/
+build/
+out/
+
+############################
+# Environment variables
+############################
+.env
+.env.*
+!.env.example
+
+############################
+# Cache & coverage
+############################
+coverage/
+.nyc_output/
+.cache/
+.eslintcache
+
+############################
+# OS / Editor files
+############################
+.DS_Store
+Thumbs.db
+
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+############################
+# Runtime data
+############################
+pids
+*.pid
+*.seed
+*.pid.lock
+
+############################
+# Optional tooling
+############################
+npm-packages-offline-cache/
+.yarn-integrity
+.pnpm-store/
+
+############################
+# Vite / React specific
+############################
+*.local
